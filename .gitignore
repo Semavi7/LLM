@@ -1,0 +1,57 @@
+# --- PYTHON TEMEL ---
+# Derlenmiş python dosyaları (Gereksizdir)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- SANAL ORTAM (Virtual Environment) ---
+# Bu klasör sadece senin bilgisayarında geçerlidir. 
+# Başkası 'requirements.txt' ile kendi ortamını kurar.
+.venv/
+venv/
+env/
+ENV/
+
+# --- IDE AYARLARI ---
+# Senin VS Code renk ayarların vs. repoya gitmemeli.
+.vscode/
+.idea/
+
+# --- JUPYTER NOTEBOOK ---
+# Notebook checkpoint'leri (otomatik kayıtlar)
+.ipynb_checkpoints/
+
+# --- LLM VE MODEL DOSYALARI (ÇOK ÖNEMLİ) ---
+# Git, kod depolamak içindir. GB'lık model dosyaları buraya atılmaz.
+# HuggingFace Hub kullanılır bunlar için.
+*.bin
+*.pth
+*.safetensors
+*.pt
+*.h5
+
+# --- EĞİTİM ÇIKTILARI VE KLASÖRLERİ ---
+# Senin eğittiğin model klasörleri
+benim_gpt_modelim/
+benim_ozel_modelim/
+benim_hizli_modelim/
+sonuc_model/
+runs/
+wandb/
+
+# Hugging Face önbelleği
+.cache/
+
+# --- VERİ SETLERİ ---
+# Büyük metin dosyaları repoyu şişirir.
+*.csv
+*.tsv
+# Tüm .txt dosyalarını yoksay AMA...
+*.txt
+# ...requirements.txt dosyasını ASLA yoksayma (O çok lazım!)
+!requirements.txt
+
+# --- İŞLETİM SİSTEMİ ---
+Thumbs.db
+Desktop.ini
+.DS_Store
